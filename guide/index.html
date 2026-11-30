@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sell a $3k–$5k content plan to realtors — GhostFrame Media</title>
+<meta name="description" content="A simple guide: what to sell, how to find clients, and what you never have to make yourself.">
+<link rel="icon" type="image/png" sizes="32x32" href="/Brand Assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/Brand Assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAFAF8;
+  --txt:#111;
+  --txt-2:#5b5b58;
+  --txt-3:#8a8a86;
+  --line:#e6e6e2;
+  --accent:#0B8F5A;
+  --strike:#e03a3a;
+  --card:#fff;
+  --s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;--s6:96px;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.page{max-width:520px;margin:0 auto;padding:0 var(--s3)}
+section{padding-block:var(--s6) var(--s5);border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+
+/* labels come straight from the guide: a small tracked line naming each part */
+.label{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--txt-3);margin-bottom:var(--s3)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--accent)}
+
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.04}
+h1{font-size:clamp(44px,12vw,58px)}
+h2{font-size:clamp(34px,9vw,44px)}
+h1 .price{color:var(--accent)}
+/* the guide's signature: the key words sit in a black block */
+.mark{background:var(--txt);color:#fff;border-radius:8px;padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.lede{margin-top:var(--s3);font-size:19px;line-height:1.55;color:var(--txt-2)}
+p.body{margin-top:var(--s2);font-size:18px;line-height:1.6;color:var(--txt-2)}
+.note{margin-top:var(--s3);font-size:15px;line-height:1.55;color:var(--txt-3)}
+
+.cover{padding-top:var(--s5);min-height:88vh;min-height:88svh;display:flex;flex-direction:column}
+.cover .label{margin-bottom:auto;padding-bottom:var(--s5)}
+.cover-foot{margin-top:auto;padding-top:var(--s5);font-size:13.5px;color:var(--txt-3)}
+
+/* add-on services: name on the left, what it does on the right */
+.rows{margin-top:var(--s4);list-style:none;border-top:1px solid var(--line)}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:var(--s2);padding:18px 0;border-bottom:1px solid var(--line)}
+.rows b{font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.35}
+.rows span{font-size:15px;line-height:1.45;color:var(--txt-2);text-align:right}
+
+/* tiers */
+.tiers{margin-top:var(--s4);display:grid;gap:var(--s2)}
+.tier{background:var(--card);border:1.5px solid var(--txt);border-radius:16px;padding:22px 22px 20px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px var(--s2);align-items:start}
+.tier h3{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.tier ul{grid-column:1;list-style:none;font-size:15px;line-height:1.5;color:var(--txt-2)}
+.tier li{display:inline}
+.tier li+li::before{content:", "}
+.tier .amt{grid-column:2;grid-row:1 / span 2;text-align:right;line-height:1}
+.tier .amt b{display:block;font-size:30px;font-weight:800;letter-spacing:-.03em;color:var(--accent)}
+.tier .amt small{display:block;margin-top:6px;font-size:13px;color:var(--txt-2)}
+
+/* finding clients: a real sequence, so it is numbered */
+.steps{margin-top:var(--s4);list-style:none;counter-reset:step;display:grid;gap:var(--s3)}
+.steps li{counter-increment:step;display:grid;grid-template-columns:36px minmax(0,1fr);row-gap:2px}
+.steps li::before{content:counter(step,decimal-leading-zero);grid-row:1 / span 2;padding-top:6px;font-size:14px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.steps b{font-size:22px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.steps span{font-size:16px;color:var(--txt-2)}
+
+/* what you don't do */
+.struck{margin-top:var(--s4);list-style:none;display:grid;gap:10px}
+.struck li{position:relative;width:max-content;font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.struck s{text-decoration:none}
+.struck li::after{content:"";position:absolute;left:0;right:0;top:54%;height:4px;border-radius:2px;background:var(--strike)}
+
+/* CTA */
+.cta{display:flex;align-items:center;justify-content:center;margin-top:var(--s4);min-height:60px;padding:0 var(--s3);
+  background:var(--txt);color:#fff;border-radius:14px;font-size:18px;font-weight:700;text-decoration:none;letter-spacing:-.01em;
+  box-shadow:0 1px 2px rgba(17,17,17,.08),0 12px 24px -14px rgba(11,143,90,.45);
+  transition:transform .25s var(--ease),background-color .2s var(--ease)}
+.cta:hover{background:#000;transform:translateY(-2px)}
+.cta:active{transform:translateY(0) scale(.985)}
+.cta:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.site{display:block;margin-top:var(--s2);text-align:center;font-size:15px;font-weight:600;color:var(--txt-2);text-decoration:none;border-radius:6px}
+.site:hover{color:var(--txt)}
+.site:active{opacity:.7}
+
+footer{padding:var(--s4) 0 var(--s5);border-top:1px solid var(--line);font-size:13.5px;line-height:1.5;color:var(--txt-3)}
+
+@media (min-width:600px){section{padding-block:120px 80px}}
+@media (prefers-reduced-motion:reduce){.cta{transition:none}.cta:hover{transform:none}}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <section class="cover" aria-labelledby="g-title">
+    <p class="label brand">GhostFrame Media</p>
+    <h1 id="g-title">Sell a <span class="price">$3k–$5k</span> content plan to realtors.</h1>
+    <p class="lede">A simple guide: what to sell, how to find clients, and what you never have to make yourself.</p>
+    <p class="cover-foot">7 short parts. Scroll to read.</p>
+  </section>
+
+  <section aria-labelledby="g-sell">
+    <p class="label">What you sell</p>
+    <h2 id="g-sell">A monthly <span class="mark">content plan.</span></h2>
+    <p class="lede">Scripts, reels and captions, ready to post.</p>
+    <p class="body">Realtors don't buy videos. They buy being visible, and conversations with future clients.</p>
+  </section>
+
+  <section aria-labelledby="g-addons">
+    <p class="label">Add-on services</p>
+    <h2 id="g-addons">Add services <span class="mark">you can charge for.</span></h2>
+    <ul class="rows">
+      <li><b>Publishing</b><span>Posts on schedule, with captions</span></li>
+      <li><b>Qualified leads</b><span>ManyChat: comment, DM, tag the real leads</span></li>
+      <li><b>Research bot</b><span>Telegram: ideas from reels that work</span></li>
+      <li><b>GoHighLevel</b><span>One CRM and automatic follow-up</span></li>
+      <li><b>Websites + 3D</b><span>Lead page and animated house views</span></li>
+    </ul>
+    <p class="note">Start with one. Set it up once, reuse it for every client. Next: bundle them into packages.</p>
+  </section>
+
+  <section aria-labelledby="g-tiers">
+    <p class="label">Packages (examples)</p>
+    <h2 id="g-tiers">Bundle them into <span class="mark">tiers.</span></h2>
+    <div class="tiers">
+      <article class="tier">
+        <h3>Starter</h3>
+        <ul><li>12 reels</li><li>captions</li><li>1 call</li></ul>
+        <p class="amt"><b>$3,000</b><small>per month</small></p>
+      </article>
+      <article class="tier">
+        <h3>Growth</h3>
+        <ul><li>20 reels</li><li>publishing</li><li>qualified-leads flow</li></ul>
+        <p class="amt"><b>$4,000</b><small>per month</small></p>
+      </article>
+      <article class="tier">
+        <h3>Premium</h3>
+        <ul><li>28 reels</li><li>publishing</li><li>leads flow</li><li>CRM</li><li>3D house views</li></ul>
+        <p class="amt"><b>$5,000</b><small>per month</small></p>
+      </article>
+    </div>
+    <p class="note">Every add-on is a reason to charge more. Adapt quantities and prices to your market.</p>
+  </section>
+
+  <section aria-labelledby="g-clients">
+    <p class="label">Finding clients</p>
+    <h2 id="g-clients">Three steps. <span class="mark">Every day.</span></h2>
+    <ol class="steps">
+      <li><b>Pick one city</b><span>Focus on one market first.</span></li>
+      <li><b>List 20 realtors</b><span>People who post inconsistently.</span></li>
+      <li><b>Message a few daily</b><span>Offer a free sample, so they see the work before they pay.</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="g-dont">
+    <p class="label">What you don't do</p>
+    <h2 id="g-dont">You don't make the content.</h2>
+    <ul class="struck" aria-label="Handled for you">
+      <li><s>Scripts</s></li>
+      <li><s>Editing</s></li>
+      <li><s>Content</s></li>
+    </ul>
+    <p class="body">A white-label studio makes all of it, under your brand. Your job: find clients, talk to them, keep them happy.</p>
+  </section>
+
+  <section aria-labelledby="g-next">
+    <p class="label">Next step</p>
+    <h2 id="g-next">Send us one realtor <span class="mark">you want to win.</span></h2>
+    <p class="lede">We build a free pitch pack: a competitor report plus two sample reels you can use in your outreach.</p>
+    <a class="cta" href="/#pitch-pack">Try it free.</a>
+    <a class="site" href="/">ghostframemedia.com</a>
+  </section>
+
+</main>
+<footer class="page">Examples only. Results vary by market. Not a promise of income.</footer>
+</body>
+</html>
