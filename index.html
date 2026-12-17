@@ -297,6 +297,17 @@ h1,h2,h3,h4{font-weight:700;letter-spacing:-.022em;line-height:1.05}
 .price-main{box-shadow:var(--lift)}
 .price-note{margin-top:28px;text-align:center;font-size:17px;font-weight:600}
 
+/* ---------- for individuals: the pitch on the left, one plan card on the right ---------- */
+.solo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;margin-top:56px;align-items:start}
+.solo-copy .h-section{max-width:20ch}
+.solo-sub{margin-top:18px;font-size:clamp(18px,1.5vw,20px);line-height:1.5;font-weight:600;color:var(--txt);max-width:44ch}
+.solo-copy .problem-text{margin-top:16px}
+@media (max-width:900px){.solo{grid-template-columns:1fr;gap:32px}}
+
+/* results disclaimer, under the headline number */
+.results-proof .results-note{margin-top:14px;max-width:60ch;font-size:14px;font-weight:400;letter-spacing:0;line-height:1.5;color:var(--txt-500)}
+.foot-disclaimer{margin-top:14px;font-size:13px;line-height:1.5;color:var(--txt-500)}
+
 /* ---------- margin chart: what the agency keeps as the roster grows ---------- */
 .chart-wrap{position:relative;margin:72px auto 0;max-width:820px}
 /* cast shadow: an ellipse on the surface beneath the card */
@@ -567,6 +578,7 @@ dialog.pp[open] .pp-card{animation:pp-in .4s var(--ease)}
         <a href="#steps">How It Works</a>
         <a href="#sample-report">Sample Report</a>
         <a href="#pricing">Pricing</a>
+        <a href="#individuals">For individuals</a>
         <a href="#faq">FAQ</a>
       </div>
 
@@ -732,7 +744,10 @@ dialog.pp[open] .pp-card{animation:pp-in .4s var(--ease)}
   <div class="shell">
     <h2 class="section-title">Results</h2>
     <div class="results-proof">
-    <p>One realtor account: 2K to 10K average views and 150+ qualified leads into the CRM.</p>
+    <div class="results-copy">
+      <p>One realtor account: 2K to 10K average views and 150+ qualified leads into the CRM.</p>
+      <p class="results-note">Results from one realtor account. Results vary by market.</p>
+    </div>
   <figure class="proofstrip-shot">
     <img src="Brand Assets/proof/proof-lead.png" alt="Example of a qualified lead from a realtor account" onerror="this.closest('figure').remove()">
     <span class="tag">EXAMPLE</span>
@@ -933,21 +948,21 @@ dialog.pp[open] .pp-card{animation:pp-in .4s var(--ease)}
 
     <div class="price-grid">
       <article class="price price-main spot" data-glow><span class="glow" aria-hidden="true"></span>
-        <div class="amt">$1,500</div>
+        <div class="amt">$1,000</div>
         <div class="per">per realtor per month</div>
         <ul>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 24 scripts</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 24 edited reels</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Monthly report</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Unlimited market reports</li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 3-4 pitch packs a month included</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 3-4 pitch packs a month (free sample reels for their prospects)</li>
         </ul>
         <a class="btn btn-dark" href="#pitch-pack" data-pitch>Get a free pitch pack</a>
       </article>
 
       <article class="price spot" data-glow><span class="glow" aria-hidden="true"></span>
-        <div class="amt">$1,350<small>each</small></div>
-        <div class="per">3 or more realtors</div>
+        <div class="amt">$900<small>each</small></div>
+        <div class="per">for 3 or more realtors</div>
       </article>
 
       <article class="price spot" data-glow><span class="glow" aria-hidden="true"></span>
@@ -957,25 +972,33 @@ dialog.pp[open] .pp-card{animation:pp-in .4s var(--ease)}
       </article>
     </div>
 
-    <p class="price-note">You set your own price. Your client never sees ours.</p>
+    <p class="price-note">Example only. You set your own price. Your pricing and results will vary.</p>
+  </div>
+</section>
 
-    <figure class="chart-wrap">
-      <div class="chart">
-        <p class="chart-head">You sell it at $3,500. You pay us $1,500. You keep $2,000 per realtor, every month.</p>
-        <div class="chart-plot" role="img"
-             aria-label="Monthly margin you keep: 1 realtor $2,000, 2 realtors $4,000, 3 realtors $6,000, 5 realtors $10,000, 10 realtors $20,000.">
-          <div class="col" style="--h:10%;--c:#e6e7e9"><span class="v">$2K</span><i></i></div>
-          <div class="col" style="--h:20%;--c:#d9dadc"><span class="v">$4K</span><i></i></div>
-          <div class="col" style="--h:30%;--c:#c4c5c8"><span class="v">$6K</span><i></i></div>
-          <div class="col" style="--h:50%;--c:#9a9b9f"><span class="v">$10K</span><i></i></div>
-          <div class="col top" style="--h:100%;--c:var(--txt)"><span class="v">$20K</span><i></i></div>
-        </div>
-        <div class="chart-x" aria-hidden="true">
-          <span>1 realtor</span><span>2</span><span>3</span><span>5</span><span>10</span>
-        </div>
+<!-- ============ FOR INDIVIDUALS ============ -->
+<section class="section" id="individuals">
+  <div class="shell">
+    <h2 class="section-title">For individuals</h2>
+    <div class="solo">
+      <div class="solo-copy">
+        <p class="h-section">Content that can attract leads, without filming.</p>
+        <p class="solo-sub">For realtors, coaches, trainers and personal brands who want organic leads without recording or editing.</p>
+        <p class="problem-text">Get a free reel first. If you like it, keep going with a monthly plan: you only review and post. We adjust the style and the script with you.</p>
       </div>
-      <figcaption class="chart-note">10 realtors = $20,000/month.</figcaption>
-    </figure>
+      <article class="price price-main spot" data-glow><span class="glow" aria-hidden="true"></span>
+        <div class="amt">$500</div>
+        <div class="per">per month, launch price</div>
+        <ul>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 12 reels per month</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Scripts included</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Style and script adjustments</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> English or Spanish</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> No filming or editing on your side</li>
+        </ul>
+        <a class="btn btn-dark" href="mailto:hello@ghostframemedia.com?subject=Free%20reel">Get a free reel</a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -1086,6 +1109,7 @@ dialog.pp[open] .pp-card{animation:pp-in .4s var(--ease)}
       <span>© 2026 GhostFrame Media. Sign more realtors. Keep them past month 3.</span>
       <span class="legal"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></span>
     </div>
+    <p class="foot-disclaimer">Examples only. Results vary by market. Not a promise of income.</p>
   </div>
 </footer>
 
